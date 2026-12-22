@@ -28,7 +28,7 @@ NBA's "principle of verticality" foul rule through a 3D short with full pipeline
 
 | Folder | Topic | Summary |
 |--------|-------|---------|
-| [HW1](HW1/) | Mass-Spring Particle System（質點彈簧系統模擬） | From-scratch C++/OpenGL soft-body simulator built on a mass-spring system (particles, springs, semi-implicit integrator) with terrain collision, rendered with custom GLSL shaders (particle/render/shadow/skybox). Includes the assignment spec, written report, and full source (`code/`). Local submission that had never previously been pushed to GitHub. |
+| [HW1](HW1/) | Mass-Spring Particle System（質點彈簧系統模擬） | From-scratch C++/OpenGL soft-body simulator built on a mass-spring system (particles, springs, semi-implicit integrator) with terrain collision, rendered with custom GLSL shaders (particle/render/shadow/skybox). Includes the written report and full source (`code/`). Local submission that had never previously been pushed to GitHub. |
 | [HW3](HW3/) | Inverse Kinematics（反向運動學） | IK solver on the CMU mocap skeleton (AMC/ASF format) with an interactive ImGui demo for dragging end-effector targets in real time. Implements DOF-respecting Jacobian (damped least squares via SVD), Cyclic Coordinate Descent (CCD), and a bonus FABRIK+CCD hybrid solver, plus joint weighting, gimbal-lock fallback, and live convergence/residual display. |
 | [Project](Project/) | Final Project — NBA Cylinder Foul Rule Short Film（NBA犯規機制之侵犯圓柱體規則討論及視覺化） | A short animated film (Blender, EEVEE Next, 1920×1080 @ 60fps, ~3:30 runtime) satirizing the NBA's "principle of verticality" defensive foul rule by literally visualizing the invisible foul cylinder. Includes full production pipeline scripts (rendering, stitching, recalculation passes) and presentation slides; the written report PDF was omitted from the public repo for privacy. Group final project. |
 
@@ -43,3 +43,8 @@ only as an uncommitted local working copy (never previously pushed anywhere);
 its README was written for this consolidation. A ~70MB demo video and a
 duplicate submission zip (identical to the loose files already present) were
 excluded to keep the repository lean.
+
+## 課程資料說明 / Course materials
+
+老師／助教發的作業說明與講義屬授課教師的著作，已從本 repo 移除；需要題目請向該課程索取。課程提供、執行程式所需的檔案（程式框架、測試程式、輸入資料等）仍保留。
+Instructor-provided assignment handouts and slides have been removed from this repository; please obtain them from the course. Course-provided files needed to run the code (starter code, test benches, input data) are kept.

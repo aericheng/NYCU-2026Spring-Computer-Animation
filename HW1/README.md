@@ -12,7 +12,7 @@ and collided against an inclined-plane terrain. Rendered with custom GLSL shader
 - `code/src/simulation/integrator.*` — Explicit Euler, semi-implicit (symplectic) Euler,
   plus bonus 4th-order Runge-Kutta and Position-Based Dynamics with XSPH viscosity
 - `code/src/simulation/terrain.*` — plane collision with restitution + friction
-- `Particle System.pdf` — assignment brief; `report.pdf` — written report
+- `report.pdf` — written report
 
 ## Build & run
 
