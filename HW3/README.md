@@ -52,7 +52,6 @@ NYCU 2026 Spring · Student: 鄭名翔
 | `include/simulation/kinematics.h` | 加了 `IKAlgorithm::FABRIK` + 兩個 UI getter |
 | `InverseKinematics/main.cpp` | UI 加 FABRIK 選項 + Iter/Residual 顯示 |
 | `report.md` / `report.pdf` | 作業報告（Question / Implementation / Discussion / Bonus / Misc） |
-| `HW3_<StudentID>.zip` | 最終繳交的 zip 快照 |
 | `package.ps1` | 自動把 cpp/h/main/pdf 包成 zip 的腳本 |
 | `md_to_pdf.py` | `report.md` → `report.html` 的轉檔腳本（再用 Edge headless 印 PDF） |
 | `HW3_IK.pdf` | 作業說明書 |
